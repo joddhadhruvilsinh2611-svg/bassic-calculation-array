@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 1. Maximum Numb
+        let arr1 = [14, 24, 3, 75, 44];
+        let max = arr1[0];
+        for (let i = 1; i < arr1.length; i++) {
+            if (arr1[i] > max) {
+                max = arr1[i];
+            }
+        }
+        console.log("Max =", max);
+
+        // 2.Minimum Numb
+        let arr2 = [14, 24, 3, 75, 44];
+        let min = arr2[0];
+        for (let i = 1; i < arr2.length; i++) {
+            if (arr2[i] < min) {
+                min = arr2[i];
+            }
+        }
+        console.log("Min =", min);
+
+        // 3.Sum of Elements
+        let arr3 = [10, 12, 14, 16];
+        let sum = 0;
+        for (let i = 0; i < arr3.length; i++) {
+            sum += arr3[i];
+        }
+        console.log(sum);
+
+        // 4.Average of Elements
+        let arr4 = [1, 4,8,10];
+        let total = 0;
+        for (let i = 0; i < arr4.length; i++) {
+            total += arr4[i];
+        }
+        let avg = total / arr4.length;
+        console.log(avg);
+
+        // 5.Count Even Numbers
+        let arr5 = [1, 2, 3, 4, 5, 6];
+        let evenCount = 0;
+        for (let i = 0; i < arr5.length; i++) {
+            if (arr5[i] % 2 === 0) {
+                evenCount++;
+            }
+        }
+        console.log("Even =", evenCount);
+
+        // 6.Count Odd Numbers
+        let arr6 = [1, 2, 3, 4, 5, 6];
+        let oddCount = 0;
+        for (let i = 0; i < arr6.length; i++) {
+            if (arr6[i] % 2 !== 0) {
+                oddCount++;
+            }
+        }
+        console.log("Odd =", oddCount);
+
+        // 7.Reverse an Array
+        let arr7 = [4,3,2,1];
+        let reversedArr = [];
+        for (let i = arr7.length - 1; i >= 0; i--) {
+            reversedArr.push(arr7[i]);
+        }
+        console.log(reversedArr);
+
+        // 8.Search Element in Array
+        let arr8 = [2, 5, 7, 4, 10];
+        let target = 4;
+        let index = -1;
+        for (let i = 0; i < arr8.length; i++) {
+            if (arr8[i] === target) {
+                index = i;
+                break;
+            }
+        }
+        if (index !== -1) {
+            console.log("Found at index", index);
+        } else {
+            console.log("Not found");
+        }
+
+        // 9.Positive Numbers
+        let arr9 = [-3, 2, -5, 4, -7];
+        let positives = [];
+        for (let i = 0; i < arr9.length; i++) {
+            if (arr9[i] > 0) {
+                positives.push(arr9[i]);
+            }
+        }
+        console.log(positives);
+
+        // 10.Negative Numbers
+        let arr10 = [-3, 2, -5, 4, -7];
+        let negatives = [];
+        for (let i = 0; i < arr10.length; i++) {
+            if (arr10[i] < 0) {
+                negatives.push(arr10[i]);
+            }
+        }
+        console.log(negatives);
+
+        // 11.Copy One Array into Another
+        let arr11 = [20, 40, 60, 80, 100];
+        let copyArr = [];
+        for (let i = 0; i < arr11.length; i++) {
+            copyArr.push(arr11[i]);
+        }
+        console.log("Copied Array =", copyArr);
+
+        // 12.Total Elements
+        let arr12 = [3, 6, 9, 12, 15];
+        let count = arr12.length;
+        console.log("Total Elements =", count);
+
+        // 13.First Element
+        let arr13 = [85, 96, 24, 84];
+        console.log("First Element =", arr13[0]);
+
+        // 14.Last Element
+        let arr14 = [85, 96, 24, 84];
+        console.log("Last Element =", arr14[arr14.length - 1]);
+
+        // 15.Swap First and Last Elements
+        let arr15 = [10, 20, 30, 40];
+        let temp = arr15[0];
+        arr15[0] = arr15[arr15.length - 1];
+        arr15[arr15.length - 1] = temp;
+        console.log(arr15);
+
+        // 16.Print Elements at Even Index
+        let arr16 = [11, 12, 13, 14, 15];
+        let evenIndices = [];
+        for (let i = 0; i < arr16.length; i++) {
+            if (i % 2 === 0) {
+                evenIndices.push(arr16[i]);
+            }
+        }
+        console.log(evenIndices);
+
+        // 17.Print Elements at Odd Index
+        let arr17 = [11, 12, 13, 14, 15];
+        let oddIndices = [];
+        for (let i = 0; i < arr17.length; i++) {
+            if (i % 2 !== 0) {
+                oddIndices.push(arr17[i]);
+            }
+        }
+        console.log(oddIndices);
+
+        // 18.Zeros in Array
+        let arr18 = [1, 0, 3, 0, 5, 0];
+        let zeroCount = 0;
+        for (let i = 0; i < arr18.length; i++) {
+            if (arr18[i] === 0) {
+                zeroCount++;
+            }
+        }
+        console.log("Zeros =", zeroCount);
+
+        // 19.Second Largest Element
+        let arr19 = [12, 84, 44, 24, 20];
+        arr19.sort(function (a, b) { return b - a });
+        console.log("Second Largest =", arr19[1]);
+
+        // 20.Second Smallest Element
+        let arr20 = [12, 84, 44, 24, 20];
+        arr20.sort(function (a, b) { return a - b });
+        console.log("Second Smallest =", arr20[1]);
+    </script>
+</body>
+
+</html>
